@@ -1,4 +1,4 @@
-   Hey, I'm Amar Kale!
+#   Hey, I'm Amar Kale!
 
 ### 💻 Aspiring Java Full Stack Developer | B.Tech EnTC '27
 
