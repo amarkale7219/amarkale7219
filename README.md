@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Amar Kale!
+   Hey, I'm Amar Kale!
 
 ### 💻 Aspiring Java Full Stack Developer | B.Tech EnTC '27
 
@@ -8,14 +8,14 @@ Building practical applications, solving problems, and continuously growing as a
 
 ---
 
-## 🚀 About Me
+##  About Me
 
-- 🎓 Pursuing B.Tech in Electronics & Telecommunication Engineering.
-- 💻 Completed Java Full Stack Development training from QSpiders.
-- ☕ Interested in Java Backend and Full Stack Development.
-- 🌱 Currently exploring Python and Artificial Intelligence.
-- 🔭 Working on practical software development projects.
-- 🤝 Open to Software Developer Internships, collaborations, and opportunities.
+- Pursuing B.Tech in Electronics & Telecommunication Engineering.
+- Completed Java Full Stack Development training from QSpiders.
+- Interested in Java Backend and Full Stack Development.
+- Currently exploring Python and Artificial Intelligence.
+- Working on practical software development projects.
+-  Open to Software Developer Internships, collaborations, and opportunities.
 
 ---
 
@@ -81,11 +81,6 @@ A food-related application development project.
 
 🔗 [Explore My GitHub Repositories](https://github.com/amarkale7219?tab=repositories)
 
-### 5. AutoPrimary_Hibernate
-
-A Java project involving Hibernate.
-
-🔗 [Explore My GitHub Repositories](https://github.com/amarkale7219?tab=repositories)
 
 ---
 
@@ -120,9 +115,9 @@ A Java project involving Hibernate.
 
 📧 **Email:** amarkale9359@gmail.com
 
-📍 **Location:** Pune, Maharashtra, India
+ **Location:** Pune, Maharashtra, India
 
-💼 **Open to:** Java Developer Internships | Full Stack Developer Opportunities | Software Engineering Roles
+ **Open to:** Java Developer Internships | Full Stack Developer Opportunities | Software Engineering Roles
 
 ---
 
